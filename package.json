@@ -1,0 +1,9 @@
+{
+  "name": "ebasket-sniper-superbet-v11-testado",
+  "version": "11.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo Superbet V11 ready"
+  },
+  "dependencies": {}
+}
